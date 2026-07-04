@@ -1,0 +1,147 @@
+{
+  "repository": "frontend-learning-projects",
+  "created_from": "The Complete 2024 Web Development Bootcamp.zip",
+  "project_count": 14,
+  "projects": [
+    {
+      "slug": "html-portfolio",
+      "title": "HTML Portfolio",
+      "description": "A multipage HTML portfolio connecting early course projects.",
+      "technologies": [
+        "HTML"
+      ]
+    },
+    {
+      "slug": "resume-website",
+      "title": "Resume Website",
+      "description": "A resume-style website created with semantic HTML and inline styling.",
+      "technologies": [
+        "HTML"
+      ]
+    },
+    {
+      "slug": "color-vocabulary",
+      "title": "Color Vocabulary",
+      "description": "A CSS selector and color styling exercise.",
+      "technologies": [
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "slug": "motivation-meme",
+      "title": "Motivation Meme",
+      "description": "A centered image-and-text composition using CSS typography and spacing.",
+      "technologies": [
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "slug": "css-flag",
+      "title": "CSS Flag",
+      "description": "A flag illustration built entirely with nested HTML elements and CSS.",
+      "technologies": [
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "slug": "web-design-agency",
+      "title": "Web Design Agency",
+      "description": "A responsive agency layout using floats, media queries, and reusable styling.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "Responsive"
+      ]
+    },
+    {
+      "slug": "pricing-table",
+      "title": "Flexbox Pricing Table",
+      "description": "A responsive pricing layout created with CSS Flexbox.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "Flexbox"
+      ]
+    },
+    {
+      "slug": "mondrian-grid",
+      "title": "Mondrian Grid",
+      "description": "A Mondrian-inspired composition built with CSS Grid.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "Grid"
+      ]
+    },
+    {
+      "slug": "bootstrap-components",
+      "title": "Bootstrap Components",
+      "description": "A responsive moving-service page assembled with Bootstrap components.",
+      "technologies": [
+        "HTML",
+        "Bootstrap"
+      ]
+    },
+    {
+      "slug": "tindog",
+      "title": "TinDog",
+      "description": "A Bootstrap-based landing page with feature, testimonial, and pricing sections.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "Bootstrap"
+      ]
+    },
+    {
+      "slug": "dice-game",
+      "title": "Dice Game",
+      "description": "A two-player dice game that uses JavaScript and DOM updates.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "slug": "drum-kit",
+      "title": "Drum Kit",
+      "description": "An interactive drum kit with mouse, keyboard, audio, and animation events.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "slug": "jquery-playground",
+      "title": "jQuery Playground",
+      "description": "Practice with selectors, event handling, animations, and DOM changes using jQuery.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "jQuery"
+      ]
+    },
+    {
+      "slug": "simon-game",
+      "title": "Simon Game",
+      "description": "A memory game implemented with JavaScript, jQuery, sound, and sequence validation.",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "jQuery"
+      ]
+    }
+  ],
+  "excluded_material": [
+    "solutions",
+    "answer folders",
+    "goal images",
+    "course PDFs",
+    "nested .git history"
+  ]
+}
